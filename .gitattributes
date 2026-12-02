@@ -1,0 +1,5 @@
+# Store text files with LF line endings and check them out as LF on every OS,
+# so editors on Windows do not turn every line into a diff.
+* text=auto eol=lf
+*.png binary
+*.pdf binary

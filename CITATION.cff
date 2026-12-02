@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "pec-circular-aperture: free-electron decoherence near a circular aperture in a thin perfect-conductor film"
+type: software
+authors:
+  - family-names: Velasco
+    given-names: Cruz I.
+    affiliation: "ICFO-Institut de Ciencies Fotoniques, The Barcelona Institute of Science and Technology"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/civelasco/electron-decoherence-circular-aperture"
+keywords:
+  - electron microscopy
+  - decoherence
+  - mode matching
+  - electromagnetism
+preferred-citation:
+  type: article
+  title: "Electron decoherence in cylindrical holes and circular apertures"
+  authors:
+    - family-names: Velasco
+      given-names: Cruz I.
+    - family-names: "García de Abajo"
+      given-names: F. Javier
+  journal: "Physical Review B"
+  volume: 114
+  start: 225402
+  year: 2026
+  doi: "10.1103/dxbg-9bs6"
